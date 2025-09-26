@@ -1,0 +1,54 @@
+# 📋 To-do List API
+
+API REST simples para gerenciamento de tarefas (To-do List), desenvolvida com **Node.js** e **Express**.
+
+---
+
+## 🚀 Funcionalidades
+
+- Criar tarefas  
+- Listar todas as tarefas  
+- Atualizar tarefas  
+- Deletar tarefas  
+
+---
+
+## 🛠 Tecnologias utilizadas
+
+- Node.js  
+- Express  
+- Postman – utilizado para testar as rotas da API  
+
+---
+
+## ▶️ Como rodar o projeto
+
+1. Clone o repositório:  
+`git clone https://github.com/seu-usuario/seu-repositorio.git`  
+
+2. Instale as dependências:  
+`npm install`  
+
+3. Inicie o servidor:  
+`npm start`  
+
+4. Acesse a API em:  
+`http://localhost:3000/api/todos`  
+
+---
+
+## 📁 Estrutura do projeto
+
+📦 todo-api  
+ ┣ 📂 routes  
+ ┃ ┗ 📜 todoRoutes.js  
+ ┣ 📜 index.js  
+ ┣ 📜 package.json  
+ ┣ 📜 package-lock.json  
+
+---
+
+## 📌 Observações
+
+- As rotas estão organizadas no arquivo `todoRoutes.js` dentro da pasta `routes`.  
+- O servidor está configurado para rodar na porta `3000`.

@@ -1,0 +1,13 @@
+
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "description": "API REST simples de To-do List com Node.js e Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
